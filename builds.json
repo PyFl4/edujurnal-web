@@ -16,5 +16,14 @@
       "WebGL.41944b9fff.loader.js",
       "WebGL.98e74f560e.wasm.unityweb"
     ]
+  },
+  {
+    "at": "2026-12-02T12:39:36.001Z",
+    "files": [
+      "WebGL.39e4f6397a.data.unityweb",
+      "WebGL.20c574491f.framework.js.unityweb",
+      "WebGL.f55a728e06.loader.js",
+      "WebGL.04d84bc36a.wasm.unityweb"
+    ]
   }
 ]
