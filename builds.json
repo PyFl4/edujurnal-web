@@ -1,0 +1,20 @@
+[
+  {
+    "at": "sebelumnya",
+    "files": [
+      "WebGL.data.unityweb",
+      "WebGL.framework.js.unityweb",
+      "WebGL.loader.js",
+      "WebGL.wasm.unityweb"
+    ]
+  },
+  {
+    "at": "2026-12-02T01:18:04.742Z",
+    "files": [
+      "WebGL.c5f4f6107e.data.unityweb",
+      "WebGL.8fd7ffc135.framework.js.unityweb",
+      "WebGL.41944b9fff.loader.js",
+      "WebGL.98e74f560e.wasm.unityweb"
+    ]
+  }
+]

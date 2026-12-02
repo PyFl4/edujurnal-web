@@ -38,9 +38,9 @@
 
     var buildUrl = "Build";
     var config = {
-      dataUrl: buildUrl + "/WebGL.data.unityweb",
-      frameworkUrl: buildUrl + "/WebGL.framework.js.unityweb",
-      codeUrl: buildUrl + "/WebGL.wasm.unityweb",
+      dataUrl: buildUrl + "/WebGL.c5f4f6107e.data.unityweb",
+      frameworkUrl: buildUrl + "/WebGL.8fd7ffc135.framework.js.unityweb",
+      codeUrl: buildUrl + "/WebGL.98e74f560e.wasm.unityweb",
       streamingAssetsUrl: "StreamingAssets",
       companyName: "EduJurnal",
       productName: "EduJurnal",
@@ -52,7 +52,7 @@
     };
 
     var script = document.createElement("script");
-    script.src = buildUrl + "/WebGL.loader.js";
+    script.src = buildUrl + "/WebGL.41944b9fff.loader.js";
     script.onload = function () {
       createUnityInstance(canvas, config, function (progress) {
         fill.style.width = Math.round(100 * progress) + "%";
